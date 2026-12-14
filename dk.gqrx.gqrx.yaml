@@ -295,7 +295,7 @@ modules:
       - type: git
         url: https://github.com/BertoldVdb/libmirisdr-6.git
         # latest main for multiple fixes
-        commit: 1d57ab26026520326cd4adb93386b1090074bb5a
+        commit: 134a7e9ee91d074a34161b314b51b3f2cd9f6822
 
   - name: soapy_uhd
     buildsystem: cmake-ninja
